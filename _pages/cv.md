@@ -17,7 +17,7 @@ Quantum algorithms for scientific computing; quantum chemistry; hybrid oscillato
 Education
 ======
 * **Ph.D. in Electrical Engineering**, NC State University, Raleigh, NC. Aug 2024 – May 2029 (expected). GPA: 4.00/4.00
-* **M.S. in Electrical Engineering**, NC State University, Raleigh, NC. Aug 2024 – Dec 2026 (expected). GPA: 4.00/4.00
+* **M.S. in Electrical Engineering**, NC State University, Raleigh, NC. Aug 2024 – Dec 2026. GPA: 4.00/4.00
 * **B.Sc. in Electrical and Electronic Engineering**, Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh. Mar 2018 – May 2023. GPA: 3.86/4.00
 
 Research experience

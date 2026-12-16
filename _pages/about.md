@@ -25,6 +25,7 @@ I also collaborate with researchers at Oak Ridge National Laboratory on quantum 
 News
 ======
 
+- **Dec 2026** — Graduated with an M.S. in Electrical Engineering from NC State University. [Read the post](/posts/2026/12/ms-electrical-engineering-graduation/).
 - **Nov 2026** — New preprint: [Symmetry classification of hyperfine rovibrational molecular phase space](https://arxiv.org/abs/2611.23406). Molecular symmetry by itself gives rise to absolutely maximally entangled states among rotation, nuclear spin, and vibration. [Read the blog post](/posts/2026/11/symmetry-classification-molecular-phase-space/).
 - **2026** — Our paper on [gate-level quantum simulation of nonunitary linear dynamics with hybrid oscillator–qubit architecture](https://doi.org/10.1088/2058-9565/aea2c6) was published in *Quantum Science and Technology*, and I presented it as a poster at the IEEE QCE 2026 SIPQ workshop in Toronto. [Read the blog post](/posts/2026/11/hybrid-oscillator-qubit-nonunitary-dynamics/).
 - **Apr 2026** — Contributed talk on the quantum theory of molecular phase space at the Telluride workshop *Quantum Computing for Quantum Chemistry, Molecular Dynamics, and Beyond*.
