@@ -46,7 +46,7 @@ Publications
 **In preparation**
 * **Das, E. R.**, Albert, V. V., and Liu, Y. “Quantum theory of molecular phase space: symmetry-fixed rovibrational and nuclear-spin states.”
 * **Das, E. R.**, Albert, V. V., and Liu, Y. “Symmetry-protected molecular qudit quantum computing.”
-* **Das, E. R.**, Zheng, M., Stavenger, T., and Liu, Y. “Hardware-native programmable emulation in hybrid oscillator–qubit simulation of nonlinear dynamics.”
+* **Das, E. R.**, Zheng, M., Stavenger, T., and Liu, Y. “Native nonlinearities and control costs in oscillator–qubit quantum simulation.”
 
 Presentations
 ======
