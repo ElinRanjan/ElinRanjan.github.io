@@ -2,14 +2,14 @@
 title: 'Graduated: M.S. in Electrical Engineering from NC State'
 date: 2026-12-15
 permalink: /posts/2026/12/ms-electrical-engineering-graduation/
-excerpt: 'I have completed my Master of Science in Electrical Engineering at NC State University, a milestone on the way to my PhD.'
+excerpt: 'I have completed my Master of Science in Electrical Engineering at NC State University with a 4.00 GPA, a milestone on the way to my PhD.'
 tags:
   - graduation
   - NC State
   - milestones
 ---
 
-I'm happy to share that I have completed my **Master of Science in Electrical Engineering** at **NC State University**.
+I'm happy to share that I have completed my **Master of Science in Electrical Engineering** at **NC State University**, graduating with a **4.00/4.00 GPA**.
 
 ![Elin Ranjan Das in graduation regalia in front of the Memorial Belltower at NC State University](/images/msee-graduation-2026.jpg)
 *At the Memorial Belltower, NC State University.*
